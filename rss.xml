@@ -2,26 +2,12 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Riigikohtu uued lahendid</title>
-    <link>https://rikos.rik.ee/?otsuseKpalgus=02.11.2026&amp;otsuseKpLopp=02.12.2026&amp;pageSize=100&amp;sortVaartus=LahendiKuulutamiseAeg&amp;sortAsc=false</link>
+    <link>https://rikos.rik.ee/?otsuseKpalgus=03.11.2026&amp;otsuseKpLopp=03.12.2026&amp;pageSize=100&amp;sortVaartus=LahendiKuulutamiseAeg&amp;sortAsc=false</link>
     <description>Riigikohtu viimased avaldatud lahendid</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>et</language>
-    <lastBuildDate>Wed, 02 Dec 2026 04:21:47 +0000</lastBuildDate>
-    <item>
-      <title>4-26-1180/22 | 02.11.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=4-26-1180%2F22</link>
-      <description>Kohtuotsus | Maksu- ja Tolliameti kassatsioonkaebus Harju Maakohtu 11. juuni 2026. a otsuse peale German Krongauzi väärteoasjas rahvusvahelise sanktsiooni seaduse § 36¹ lg 1 järgi.</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=4-26-1180%2F22</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>1-24-3750/109 | 02.11.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=1-24-3750%2F109</link>
-      <description>Kolleegiumi kogu koosseisule andmise määrus | Svetlana Burceva kaitsja vandeadvokaat Sven Sillari kassatsioon Tallinna Ringkonnakohtu 9. oktoobri 2025. a otsuse peale kriminaalasjas Svetlana Burceva süüdistuses KarS §-de 93¹ lg 1 ja 232 lg 1 järgi.</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=1-24-3750%2F109</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 04:54:49 +0000</lastBuildDate>
     <item>
       <title>2-25-7954/37 | 04.11.2026</title>
       <link>https://rikos.rik.ee/?asjaNr=2-25-7954%2F37</link>
@@ -211,6 +197,27 @@ töökord“ peale.</description>
       <description>Kohtumäärus | XXX määruskaebus Tartu Ringkonnakohtu 13.05.2026 määruse peale XXX kaebuses Tartu Vangla kohustamiseks</description>
       <guid isPermaLink="false">https://rikos.rik.ee/LahendiOtsingEriVaade?asjaNr=3-25-675</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2-25-4672/17 | 02.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=2-25-4672%2F17</link>
+      <description>Kohtumäärus | Valter Vaha määruskaebus Tartu Ringkonnakohtu 7.01.2026.a määruse peale Valter Vaha hagis Gildi Kapital OÜ vastu võlgnevuse väljamõistmiseks</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-25-4672%2F17</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2-22-16192/104 | 02.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=2-22-16192%2F104</link>
+      <description>Kohtumäärus | Kohtla-Järve linn, Humala tn 5 korteriühistu määruskaebus Tartu Ringkonnakohtu 23.09.2025.a määruse peale Jaroslav Tšerkassovi avalduses Kohtla-Järve linn Humala tn 5 korteriühistu vastu küttesüsteemiga liitumise nõusoleku saamiseks ja ümberehitustööde kooskõlastamiseks ning Kohtla-Järve linn Humala tn 5 korteriühistu vastuavalduses Jaroslav Tšerkassovi vastu keskküttesüsteemi taastamiseks kohustamise nõudes</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-22-16192%2F104</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2-23-9479/56 | 02.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=2-23-9479%2F56</link>
+      <description>Kohtuotsus | OÜ Chester Universal kassatsioonkaebus ja OÜ Mantika vastukassatsioonkaebus Tallinna Ringkonnakohtu 27.02.2026 otsuse peale OÜ Mantika hagis OÜ Chester Universal vastu maaklerilepingust tuleneva võla ja viivise väljamõistmiseks</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-23-9479%2F56</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
