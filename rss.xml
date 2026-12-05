@@ -2,33 +2,12 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Riigikohtu uued lahendid</title>
-    <link>https://rikos.rik.ee/?otsuseKpalgus=04.11.2026&amp;otsuseKpLopp=04.12.2026&amp;pageSize=100&amp;sortVaartus=LahendiKuulutamiseAeg&amp;sortAsc=false</link>
+    <link>https://rikos.rik.ee/?otsuseKpalgus=05.11.2026&amp;otsuseKpLopp=05.12.2026&amp;pageSize=100&amp;sortVaartus=LahendiKuulutamiseAeg&amp;sortAsc=false</link>
     <description>Riigikohtu viimased avaldatud lahendid</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>et</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:28:28 +0000</lastBuildDate>
-    <item>
-      <title>2-25-7954/37 | 04.11.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=2-25-7954%2F37</link>
-      <description>Kohtumäärus | Kohtutäituri Kaire Põltsi määruskaebus Tallinna Ringkonnakohtu 06.03.2026 määruse peale Kristo Sootalu kaebuses kohtutäituri Kaire Põltsi 19. mai 2025. a otsusele täiteasjas 025/2017/3189</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-25-7954%2F37</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>1-25-5899/23 | 04.11.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=1-25-5899%2F23</link>
-      <description>Kohtuotsus | Tarmo Sõmera kaitsja vandeadvokaat Mihkel Gaveri teistmisavaldus Tartu Maakohtu 27. oktoobri 2025. a otsuse peale kriminaalasjas Tarmo Sõmera süüditunnistamises KarS § 184 lg 2 p 1 järgi.</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=1-25-5899%2F23</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2-24-4163/69 | 04.11.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=2-24-4163%2F69</link>
-      <description>Kohtumäärus | P.E. määruskaebus Tallinna Ringkonnakohtu 30.03.2026 määruse peale P.E. avalduses A.E. vastu alaealise lapse suhtes ühise hooldusõiguse lõpetamiseks ning ainuhooldusõiguse või osalise hooldusõiguse andmiseks avaldajale</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-24-4163%2F69</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 04:17:02 +0000</lastBuildDate>
     <item>
       <title>3-23-1175/27 | 05.11.2026</title>
       <link>https://rikos.rik.ee/?asjaNr=3-23-1175%2F27</link>
