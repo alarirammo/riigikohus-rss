@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>et</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:33:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:29:32 +0000</lastBuildDate>
     <item>
       <title>5-26-44/3 | 10.11.2026</title>
       <link>https://rikos.rik.ee/?asjaNr=5-26-44%2F3</link>
@@ -87,13 +87,6 @@ töökord“ peale.</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>2-24-2658/27 | 25.11.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=2-24-2658%2F27</link>
-      <description>Kohtuotsus | Osaühing Arendus &amp; Haldus kassatsioonkaebus Tartu Ringkonnakohtu 08.12.2025 otsuse peale Estwood OÜ hagis Osaühingu Arendus &amp; Haldus vastu võlgnevuse ja kahju hüvitamise nõudes</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-24-2658%2F27</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>1-26-5874/41 | 25.11.2026</title>
       <link>https://rikos.rik.ee/?asjaNr=1-26-5874%2F41</link>
       <description>Kohtumäärus | A kaitsja vandeadvokaat Alar Neilandi määruskaebus Tallinna Ringkonnakohtu 14. septembri 2026. a määruse peale. A vahistamine.</description>
@@ -101,10 +94,24 @@ töökord“ peale.</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>2-24-2658/27 | 25.11.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=2-24-2658%2F27</link>
+      <description>Kohtuotsus | Osaühing Arendus &amp; Haldus kassatsioonkaebus Tartu Ringkonnakohtu 08.12.2025 otsuse peale Estwood OÜ hagis Osaühingu Arendus &amp; Haldus vastu võlgnevuse ja kahju hüvitamise nõudes</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-24-2658%2F27</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>5-26-38/15 | 25.11.2026</title>
       <link>https://rikos.rik.ee/?asjaNr=5-26-38%2F15</link>
       <description>Kohtumäärus | Õiguskantsleri taotlus tunnistada kehtetuks Viimsi Vallavolikogu 13.12.2022. a määruse nr 22 „Planeerimisalase tegevuse korraldamine Viimsi vallas“ § 11</description>
       <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=5-26-38%2F15</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>5-26-35/15 | 25.11.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=5-26-35%2F15</link>
+      <description>Kohtumäärus | Õiguskantsleri taotlus tunnistada kehtetuks Keila Linnavolikogu 28.02.2023 määruse nr 7 „Detailplaneeringukohaste rajatiste väljaehitamise või väljaehitamisega seotud kulude kandmise kord Keila linnas“ § 6</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=5-26-35%2F15</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -119,13 +126,6 @@ töökord“ peale.</description>
       <link>https://rikos.rik.ee/?asjaNr=3-24-572%2F51</link>
       <description>Kohtuotsus | Osaühingu SE Aqua kassatsioonkaebus Tartu Ringkonnakohtu 23.12.2025 otsuse peale Osaühingu SE Aqua kaebuses Peipsiääre valla vastu</description>
       <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=3-24-572%2F51</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>5-26-35/15 | 25.11.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=5-26-35%2F15</link>
-      <description>Kohtumäärus | Õiguskantsleri taotlus tunnistada kehtetuks Keila Linnavolikogu 28.02.2023 määruse nr 7 „Detailplaneeringukohaste rajatiste väljaehitamise või väljaehitamisega seotud kulude kandmise kord Keila linnas“ § 6</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=5-26-35%2F15</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -197,6 +197,41 @@ töökord“ peale.</description>
       <description>Kohtumäärus | Karl Kabaneni individuaalkaebus tunnistada liiklusseaduse § 94 lõike 2 esimene lause ning § 264 lõige 11 põhiseadusega vastuolus olevaks</description>
       <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=5-26-47%2F2</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2-22-11970/38 | 09.12.2026</title>
+      <link>https://rikos.rik.ee/LahendiOtsingEriVaade?asjaNr=2-22-11970</link>
+      <description>Kohtuotsus | BARVA EESTI OÜ kassatsioonkaebus Tallinna Ringkonnakohtu 30.01.2026 otsus peale Arvila OÜ hagis BARVA EESTI OÜ vastu sundtäitmise lubamatuks tunnistamiseks täiteasjas nr 025/2022/2536</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/LahendiOtsingEriVaade?asjaNr=2-22-11970</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>1-25-7408/36 | 09.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=1-25-7408%2F36</link>
+      <description>Kohtuotsus | Annika Kivimäe kaitsja vandeadvokaadi abi Andres Veski kassatsioon Tartu Ringkonnakohtu 15. septembri 2026. a otsuse peale kriminaalasjas Annika Kivimäe (Kivimägi) süüdistuses KarS § 118 lg 1 p-de 1 ja 2 järgi.</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=1-25-7408%2F36</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2-25-4096/47 | 09.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=2-25-4096%2F47</link>
+      <description>Kohtumäärus | M.L. määruskaebus Tallinna Ringkonnakohtu 03.03.2026 määruse peale M.L. hagis A.L. vastu elatise väljamõistmiseks</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-25-4096%2F47</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>5-26-51/2 | 09.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=5-26-51%2F2</link>
+      <description>Kohtumäärus | Kaspar Kartanase kaebus Vabariigi Valimiskomisjoni toimingu peale</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=5-26-51%2F2</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2-25-11014/26 | 09.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=2-25-11014%2F26</link>
+      <description>Kohtumäärus | Määratud esindaja vandeadvokaat Meelis Masso määruskaebus Tallinna Ringkonnakohtu 25.05.2026 määruse peale O.S. hagis A.B. vastu mittevaralise kahju hüvitamiseks ja viivise väljamõistmiseks</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-25-11014%2F26</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
