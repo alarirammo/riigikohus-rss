@@ -2,33 +2,12 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Riigikohtu uued lahendid</title>
-    <link>https://rikos.rik.ee/?otsuseKpalgus=10.11.2026&amp;otsuseKpLopp=10.12.2026&amp;pageSize=100&amp;sortVaartus=LahendiKuulutamiseAeg&amp;sortAsc=false</link>
+    <link>https://rikos.rik.ee/?otsuseKpalgus=11.11.2026&amp;otsuseKpLopp=11.12.2026&amp;pageSize=100&amp;sortVaartus=LahendiKuulutamiseAeg&amp;sortAsc=false</link>
     <description>Riigikohtu viimased avaldatud lahendid</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>et</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:48:58 +0000</lastBuildDate>
-    <item>
-      <title>5-26-44/3 | 10.11.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=5-26-44%2F3</link>
-      <description>Kohtumäärus | Urmas Ala kaebus Vabariigi Valimiskomisjoni 29.10.2026 otsuse nr 105 „Operatsioonisüsteemide määramine valijarakendusele ja hääle kontrollrakendusele Riigikogu 2027. aasta valimistel“ peale</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=5-26-44%2F3</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>1-25-1311/109 | 10.11.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=1-25-1311%2F109</link>
-      <description>Kohtuotsus | Ilgar Mamedovi kaitsja vandeadvokaat Anu Toomemägi-Kivistiku kassatsioon Tallinna Ringkonnakohtu 27. aprilli 2026. a otsuse peale kriminaalasjas Ilgar Mamedovi süüdistuses KarS § 214 lg 2 p-de 4 ja 5 – § 25 lg 2 järgi.</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=1-25-1311%2F109</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>3-25-3486/18 | 10.11.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=3-25-3486%2F18</link>
-      <description>Kohtumäärus | Tervisekassa määruskaebus Tallinna Ringkonnakohtu 28.01.2026 määruse peale Osaühingu BioDesign kaebuses Tervisekassa kohustamiseks</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=3-25-3486%2F18</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 00:02:37 +0000</lastBuildDate>
     <item>
       <title>5-26-46/3 | 12.11.2026</title>
       <link>https://rikos.rik.ee/?asjaNr=5-26-46%2F3</link>
@@ -232,6 +211,13 @@ töökord“ peale.</description>
       <description>Kohtumäärus | Määratud esindaja vandeadvokaat Meelis Masso määruskaebus Tallinna Ringkonnakohtu 25.05.2026 määruse peale O.S. hagis A.B. vastu mittevaralise kahju hüvitamiseks ja viivise väljamõistmiseks</description>
       <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-25-11014%2F26</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>5-26-50/4 | 10.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=5-26-50%2F4</link>
+      <description>Kohtumäärus | Märt Põdra kaebus Vabariigi Valimiskomisjoni 24.11.2026. a otsuse nr 107 peale</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=5-26-50%2F4</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
