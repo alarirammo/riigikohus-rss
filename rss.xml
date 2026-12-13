@@ -2,27 +2,12 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Riigikohtu uued lahendid</title>
-    <link>https://rikos.rik.ee/?otsuseKpalgus=12.11.2026&amp;otsuseKpLopp=12.12.2026&amp;pageSize=100&amp;sortVaartus=LahendiKuulutamiseAeg&amp;sortAsc=false</link>
+    <link>https://rikos.rik.ee/?otsuseKpalgus=13.11.2026&amp;otsuseKpLopp=13.12.2026&amp;pageSize=100&amp;sortVaartus=LahendiKuulutamiseAeg&amp;sortAsc=false</link>
     <description>Riigikohtu viimased avaldatud lahendid</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>et</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:40:04 +0000</lastBuildDate>
-    <item>
-      <title>5-26-46/3 | 12.11.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=5-26-46%2F3</link>
-      <description>Kohtuotsus | MTÜ Ausad Valimised kaebus Vabariigi Valimiskomisjoni 29.10.2026 otsuse nr 104 „Vabariigi Valimiskomisjoni
-töökord“ peale.</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=5-26-46%2F3</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>3-23-1274/24 | 12.11.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=3-23-1274%2F24</link>
-      <description>Kohtuotsus | Aleviku tee OÜ ja COMBICON OÜ kassatsioonkaebus Tallinna Ringkonnakohtu 11.06.2025 otsuse peale Aleviku tee OÜ ja COMBICON OÜ kaebuses Rae Vallavalitsuse keeldumise peale</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=3-23-1274%2F24</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:09 +0000</lastBuildDate>
     <item>
       <title>4-25-4787/31 | 13.11.2026</title>
       <link>https://rikos.rik.ee/?asjaNr=4-25-4787%2F31</link>
