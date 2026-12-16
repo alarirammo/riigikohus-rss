@@ -2,12 +2,12 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Riigikohtu uued lahendid</title>
-    <link>https://rikos.rik.ee/?otsuseKpalgus=15.11.2026&amp;otsuseKpLopp=15.12.2026&amp;pageSize=100&amp;sortVaartus=LahendiKuulutamiseAeg&amp;sortAsc=false</link>
+    <link>https://rikos.rik.ee/?otsuseKpalgus=16.11.2026&amp;otsuseKpLopp=16.12.2026&amp;pageSize=100&amp;sortVaartus=LahendiKuulutamiseAeg&amp;sortAsc=false</link>
     <description>Riigikohtu viimased avaldatud lahendid</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>et</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:45:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:00:36 +0000</lastBuildDate>
     <item>
       <title>1-19-3891/24 | 18.11.2026</title>
       <link>https://rikos.rik.ee/LahendiOtsingEriVaade?asjaNr=1-19-3891</link>
@@ -238,6 +238,20 @@
       <description>Kohtuotsus | Ilja Surnõtševi kaitsja vandeadvokaat Ilya Zuevi kassatsioon Harju Maakohtu 26. augusti 2026. a otsuse peale Ilja Surnõtševi väärteoasjas liiklusseaduse § 223 lg 1 ja § 236 lg 1 järgi.</description>
       <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=4-26-2655%2F28</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2-20-10970/152 | 16.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=2-20-10970%2F152</link>
+      <description>Kohtuotsus | Ilja Ivanovi kassatsioonkaebus Tallinna Ringkonnakohtu 30.03.2026 otsuse ja 20.04.2026 täiendava otsuse peale Anni Ilvese ja Antonio Montingelli hagis Ilja Ivanovi vastu võla ja viivise saamiseks</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-20-10970%2F152</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2-21-14760/58 | 16.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=2-21-14760%2F58</link>
+      <description>Kohtuotsus | Osaühing Royal Estate ja Bravotex Group OÜ kassatsioonkaebus Tallinna Ringkonnakohtu 23.02.2026 otsuse peale Osaühingu Hexanor (pankrotis) pankrotihalduri Martin Krupi hagis Osaühingu Royal Estate, Osaühingu Tankud ja Bravotex Group OÜ vastu sundtäitmise lubamatuks tunnistamiseks</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-21-14760%2F58</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
