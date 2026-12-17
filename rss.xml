@@ -2,12 +2,12 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Riigikohtu uued lahendid</title>
-    <link>https://rikos.rik.ee/?otsuseKpalgus=16.11.2026&amp;otsuseKpLopp=16.12.2026&amp;pageSize=100&amp;sortVaartus=LahendiKuulutamiseAeg&amp;sortAsc=false</link>
+    <link>https://rikos.rik.ee/?otsuseKpalgus=17.11.2026&amp;otsuseKpLopp=17.12.2026&amp;pageSize=100&amp;sortVaartus=LahendiKuulutamiseAeg&amp;sortAsc=false</link>
     <description>Riigikohtu viimased avaldatud lahendid</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>et</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:54:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:54:38 +0000</lastBuildDate>
     <item>
       <title>1-19-3891/24 | 18.11.2026</title>
       <link>https://rikos.rik.ee/LahendiOtsingEriVaade?asjaNr=1-19-3891</link>
@@ -261,10 +261,10 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>2-24-5938/35 | 16.12.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=2-24-5938%2F35</link>
-      <description>Kohtuotsus | Tallinn, Elektri tn 2 korteriühistu kassatsioonkaebus Tallinna Ringkonnakohtu 20.03.2026 otsuse peale Tallinn, Elektri tn 2 korteriühistu hagis Evali Rannu ja Risto Rannu vastu korteriomandi võõrandamise nõudes</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-24-5938%2F35</guid>
+      <title>2-24-13302/54 | 16.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=2-24-13302%2F54</link>
+      <description>Kohtumäärus | Eesti Vabariigi (Konkurentsiameti maksejõuetuse teenistuse kaudu) määruskaebus Tallinna Ringkonnaohtu 06.05.2026 määruse peale AstraStar OÜ (pankrotis) pankrotimenetluses</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-24-13302%2F54</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -275,10 +275,10 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>2-24-13302/54 | 16.12.2026</title>
-      <link>https://rikos.rik.ee/?asjaNr=2-24-13302%2F54</link>
-      <description>Kohtumäärus | Eesti Vabariigi (Konkurentsiameti maksejõuetuse teenistuse kaudu) määruskaebus Tallinna Ringkonnaohtu 06.05.2026 määruse peale AstraStar OÜ (pankrotis) pankrotimenetluses</description>
-      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-24-13302%2F54</guid>
+      <title>2-24-5938/35 | 16.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=2-24-5938%2F35</link>
+      <description>Kohtuotsus | Tallinn, Elektri tn 2 korteriühistu kassatsioonkaebus Tallinna Ringkonnakohtu 20.03.2026 otsuse peale Tallinn, Elektri tn 2 korteriühistu hagis Evali Rannu ja Risto Rannu vastu korteriomandi võõrandamise nõudes</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=2-24-5938%2F35</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
