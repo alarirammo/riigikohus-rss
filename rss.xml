@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>et</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:53:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:28:29 +0000</lastBuildDate>
     <item>
       <title>1-26-5874/41 | 25.11.2026</title>
       <link>https://rikos.rik.ee/?asjaNr=1-26-5874%2F41</link>
@@ -308,6 +308,13 @@
       <description>Kohtuotsus | Planety OÜ kassatsioonkaebus Tartu Ringkonnakohtu 22.12.2025 otsuse peale Planety OÜ kaebuses Maksu- ja Tolliameti maksuotsuse ning vaideotsuse tühistamiseks</description>
       <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=3-22-2660%2F31</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>1-26-4673/64 | 22.12.2026</title>
+      <link>https://rikos.rik.ee/?asjaNr=1-26-4673%2F64</link>
+      <description>Kohtumäärus | A kaitsja vandeadvokaat Vahur Kivistiku määruskaebus Tallinna Ringkonnakohtu 15. oktoobri 2026. a määruse peale. Ilmselt põhjendamatu kaebuse läbi vaatamata jätmise vaidlustamine.</description>
+      <guid isPermaLink="false">https://rikos.rik.ee/?asjaNr=1-26-4673%2F64</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
